@@ -1,0 +1,279 @@
+{
+  "brand": {
+    "name": "SkynetLabs Tutoring Demo",
+    "tagline": "Admissions, tutored as a craft"
+  },
+  "niche": "tutoring",
+  "niche_label": "Tutoring + Academic Prep",
+  "location": {
+    "city": "Cambridge",
+    "region": "MA",
+    "country": "US"
+  },
+  "owner": {
+    "name": "Waseem Nasir",
+    "agency": "SkynetLabs",
+    "fiverr_url": "https://www.fiverr.com/agencies/skynetjoellc",
+    "hub_url": "https://skynetjoe.com",
+    "contact_email": "waseembali2k26@gmail.com",
+    "contact_phone": "+1-617-555-0192"
+  },
+  "palette": {
+    "bg": "#F1ECE2",
+    "surface": "#E5DDC8",
+    "ink": "#1A1F2E",
+    "accent": "#6B2737",
+    "detail": "#A88753"
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "body": "Source Serif 4",
+    "mono": null
+  },
+  "dark_mode": false,
+  "hero": {
+    "kind": "photo",
+    "h1": "Admissions, *tutored* as a craft.",
+    "sub": "1:1 SAT, ACT, and Ivy-prep with tutors from Harvard, MIT, and Stanford.",
+    "photo_url": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1920&auto=format&fit=crop&q=80",
+    "photo_credit": "Photo by Aaron Burden on Unsplash",
+    "overlay": "rgba(26,31,46,0.40)",
+    "focal_point": "center"
+  },
+  "hero_3d": null,
+  "copy": {
+    "primary_cta": "Request a diagnostic →",
+    "primary_cta_href": "#contact",
+    "secondary_cta": "Speak with our director — Cambridge office",
+    "secondary_cta_href": "tel:+16175550192",
+    "sticky_mobile_bar": "Cambridge office — (617) 555-0192"
+  },
+  "trust_strip": [
+    "Tutors from Harvard · MIT · Stanford · Yale",
+    "Avg Verified Score Gain +220 SAT",
+    "30+ Years in Greater Boston",
+    "Featured · Boston Globe · Boston Magazine",
+    "IECA Member · Avg Tutor Tenure 7 Yrs"
+  ],
+  "service_area": {
+    "primary_city": "Cambridge, MA",
+    "service_area_cities": [
+      "Boston, MA",
+      "Brookline, MA",
+      "Newton, MA",
+      "Wellesley, MA",
+      "Weston, MA",
+      "Lincoln, MA",
+      "Concord, MA",
+      "Lexington, MA",
+      "Belmont, MA",
+      "Watertown, MA",
+      "Arlington, MA",
+      "Winchester, MA",
+      "Medford, MA",
+      "Somerville, MA",
+      "Beacon Hill, MA",
+      "Back Bay, MA",
+      "Charlestown, MA",
+      "Jamaica Plain, MA",
+      "Dedham, MA",
+      "Needham, MA",
+      "Wayland, MA",
+      "Sudbury, MA",
+      "Carlisle, MA",
+      "Sherborn, MA",
+      "Dover, MA",
+      "Andover, MA",
+      "North Andover, MA",
+      "Boxborough, MA",
+      "Acton, MA",
+      "Westwood, MA"
+    ]
+  },
+  "services": [
+    {
+      "slug": "sat-act",
+      "title": "SAT + ACT 1:1 Mastery",
+      "blurb": "Diagnostic-driven 1:1 preparation with tutors who scored in the 99th percentile and have personally trained 800+ students. Custom curriculum, weekly proctored sections, and detailed performance analytics. Average verified score gain of 220 SAT points across our last 100 students. We tutor the test, not test-prep clichés."
+    },
+    {
+      "slug": "subject",
+      "title": "Subject Tutoring (AP / IB / Honors)",
+      "blurb": "Subject mastery in AP Calculus BC, AP Physics C, AP Chemistry, AP US/European/World History, IB Higher Level mathematics and sciences, and the full BB&N/Cambridge Rindge & Latin honors curriculum. Tutors are domain experts — we do not use generalist undergraduates as content tutors."
+    },
+    {
+      "slug": "ivy-admissions",
+      "title": "Ivy + Selective College Admissions",
+      "blurb": "End-to-end admissions consulting from junior-year strategy through application submission. School-list construction, application narrative development, interview preparation, and timeline management. Cases capped at 12 students per consultant per cycle to ensure individualized attention."
+    },
+    {
+      "slug": "essay-atelier",
+      "title": "Application Essay Atelier",
+      "blurb": "Personal-statement and supplemental-essay craft taught as a writing discipline — not a formula. Our essay leads have published in The New Yorker and The Atlantic and bring a journalist's eye to every revision pass. Eight to twelve sessions per essay, ending with a piece that admits a person, not a profile."
+    },
+    {
+      "slug": "exec-function",
+      "title": "Executive-Function Coaching",
+      "blurb": "For students who can do the work but cannot organize the work — task initiation, planning, sustained focus, and self-monitoring as taught skills. Co-developed with Harvard-affiliated psychologists and tracked weekly. Most students see measurable change in 6 to 8 weeks."
+    },
+    {
+      "slug": "boarding",
+      "title": "Boarding-School Placement",
+      "blurb": "Andover, Exeter, Choate, Deerfield, Groton, Milton, and St. Paul's placement consulting including SSAT preparation, school-list construction, interview coaching, and parent-statement editing. Past placements include all eight schools above and the international equivalents (Le Rosey, Eton, Aiglon)."
+    }
+  ],
+  "process": [
+    {
+      "n": 1,
+      "title": "Diagnostic",
+      "blurb": "Full-length proctored SAT or ACT plus a 60-minute family meeting. Identifies actual gaps versus assumed ones."
+    },
+    {
+      "n": 2,
+      "title": "Tutor matching",
+      "blurb": "Two or three tutor candidates introduced. Sample lessons available before commitment. We match on temperament as much as content fit."
+    },
+    {
+      "n": 3,
+      "title": "Weekly cadence",
+      "blurb": "Weekly 1:1 sessions, between-session homework, and bi-weekly progress reports to parents — never to the student alone."
+    },
+    {
+      "n": 4,
+      "title": "Test-day + admissions",
+      "blurb": "Test-day logistics, score-review meeting, and continued partnership through the admissions cycle if requested."
+    }
+  ],
+  "case_study": {
+    "title": "Cambridge Rindge + Latin Junior — 1280 to 1560 in Six Months",
+    "photo_url": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=1920&auto=format&fit=crop&q=80",
+    "quote": "My son hated test prep. They paired him with a tutor who happened to have studied his exact AP Calc curriculum at Harvard, and the sessions stopped feeling like prep. He scored a 1560 in six months and applied to MIT with confidence. Money I did not regret spending.",
+    "stats": [
+      {
+        "value": "+280 pts",
+        "label": "SAT improvement"
+      },
+      {
+        "value": "6 mo",
+        "label": "Coaching duration"
+      },
+      {
+        "value": "MIT",
+        "label": "Successful application"
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "Both daughters worked with the practice for SAT and college essays — one ended up at Yale, the other at Harvard. The tutors became mentors and the essay process produced two pieces of writing my children will be proud of decades from now. That was the result we did not know to ask for.",
+      "name": "Linnea J.",
+      "role": "Cambridge parent",
+      "city": "Cambridge, MA"
+    },
+    {
+      "quote": "Diagnosed early-action target as Harvard. The team built a junior-year-through-application plan that was honest about what it would take. He got in. The week we received the letter the practice director called to congratulate us before we had told anyone outside our family. Class.",
+      "name": "The B. family",
+      "role": "BB&N junior · Harvard admit",
+      "city": "Brookline, MA"
+    },
+    {
+      "quote": "Relocated from Hong Kong for boarding-school placement. The team handled SSAT prep, school visits, parent-statement work, and interview coaching across an 18-month timeline. He starts at Choate this fall. Worth the international relocation.",
+      "name": "Annabel K.",
+      "role": "International family",
+      "city": "Hong Kong → Boston, MA"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What SAT score gain do you typically deliver?",
+      "a": "Our last 100 students averaged a verified gain of 220 SAT points. The range was 80 to 480. The variable is not tutor quality — it is starting point and time invested. We forecast realistic gains during the diagnostic and explain what would and would not be reasonable."
+    },
+    {
+      "q": "How are tutors vetted and credentialed?",
+      "a": "Every tutor scored at the 99th percentile on the test they teach, holds a degree from Harvard, MIT, Stanford, Yale, Princeton, or Brown, and has completed our internal training program. We accept under 4% of tutor applicants. Average tutor tenure with the practice is 7 years."
+    },
+    {
+      "q": "How many sessions before we see results?",
+      "a": "Most students see measurable improvement on practice sections within 4 weeks of a 90-minute weekly cadence. Full diagnostic-confirmed score gains typically emerge at the 12-to-16 week mark. Cramming 8 weeks before a test does not work; we will tell you so."
+    },
+    {
+      "q": "Do you offer in-person sessions in Cambridge?",
+      "a": "Yes — and prefer to. The Cambridge office is steps from Harvard Square and our default for any local student. Online sessions are equally effective and used for students outside the immediate Boston metro or during travel periods."
+    },
+    {
+      "q": "How do you handle test anxiety?",
+      "a": "With evidence-based protocols developed in collaboration with Harvard-affiliated psychologists. Cognitive-restructuring techniques, full-length simulated test conditions, and gradual exposure to the actual test environment. Test anxiety is rarely a personality trait; it is more often an under-prepared student responding rationally to insufficient preparation."
+    },
+    {
+      "q": "Will the same tutor work with my child throughout?",
+      "a": "Yes — continuity is part of the model. We do not rotate tutors. If a tutor relationship is not the right fit, we re-match — but the default is the same tutor across the engagement. Most students develop a multi-year relationship with their primary tutor."
+    },
+    {
+      "q": "Do you guide the full college application — not just testing?",
+      "a": "Yes, when families request it. The admissions consulting service is separate from tutoring but uses the same diagnostic philosophy. Cases are capped at 12 students per consultant per cycle, including school-list construction, narrative development, interview preparation, and timeline management."
+    },
+    {
+      "q": "What is the hourly investment for a Harvard-credentialed tutor?",
+      "a": "$295 to $445 per hour depending on tutor seniority and subject. SAT/ACT preparation typically runs at $345 per hour. Most engagements are scoped in 12 to 24 session blocks; pricing is presented in writing after the family-meeting diagnostic."
+    }
+  ],
+  "lead_magnet": {
+    "title": "The Cambridge College Admissions Timeline",
+    "subtitle": "Junior-year-through-application month-by-month roadmap. 19 pages.",
+    "cta": "Get the timeline →"
+  },
+  "photos": {
+    "hero": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1920&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1568667256549-094345857637?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1535905557558-afc4877a26fc?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=1280&auto=format&fit=crop&q=80"
+    ]
+  },
+  "competitors": [
+    "https://www.axiomlearning.com/cambridge",
+    "https://www.liviusprep.com",
+    "https://www.preppedandpolished.com",
+    "https://www.manhattaneliteprep.com/sat-preparation-tutor-class-boston",
+    "https://www.tutoringboston.com"
+  ],
+  "anti_patterns": [
+    "Cartoon owl/mortar-board mascot",
+    "$50 OFF popup",
+    "Bark/Wyzant five-star badges in header"
+  ],
+  "modules": {
+    "booking_calendar": true,
+    "service_area_map": true,
+    "photo_gallery": true,
+    "faq": true,
+    "lead_magnet": true
+  },
+  "contact": {
+    "form_endpoint": "https://api.web3forms.com/submit",
+    "calendly_url": "https://calendly.com/skynetlabs-demo/15min"
+  },
+  "seo": {
+    "title": "SAT + Ivy Admissions Tutoring Cambridge | Harvard · MIT Tutors | SkynetLabs",
+    "description": "1:1 SAT, ACT, and Ivy-prep tutoring in Cambridge with Harvard, MIT, and Stanford tutors. Avg +220 SAT verified gain. 30+ years in Greater Boston.",
+    "keywords": [
+      "sat tutor cambridge",
+      "ivy admissions consultant boston",
+      "harvard tutor cambridge",
+      "boarding school placement boston",
+      "private tutor cambridge ma"
+    ],
+    "noindex": true
+  },
+  "demo_disclosure": {
+    "enabled": true,
+    "fiverr_cta_url": "https://www.fiverr.com/agencies/skynetjoellc?utm_source=demo&utm_campaign=tutoring",
+    "contact_cta_url": "https://skynetjoe.com/contact?utm_source=demo&utm_campaign=tutoring",
+    "portfolio_url": "https://skynetjoe.com/portfolio"
+  }
+}
